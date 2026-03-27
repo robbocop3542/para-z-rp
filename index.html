@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PARA Z RP</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    .fade-up { opacity: 0; transform: translateY(40px); transition: all 0.8s ease; }
+    .fade-up.show { opacity: 1; transform: translateY(0); }
+  </style>
+</head>
+<body class="bg-gray-950 text-white font-sans">
+
+  <!-- Navbar -->
+  <nav class="flex justify-between items-center p-6 bg-black/80 backdrop-blur sticky top-0 z-50">
+    <h1 class="text-2xl font-bold">PARA Z RP</h1>
+    <div class="space-x-6">
+      <a href="#home" class="hover:text-gray-400">Home</a>
+      <a href="#about" class="hover:text-gray-400">About</a>
+      <a href="#rules" class="hover:text-gray-400">Rules</a>
+      <a href="#apply" class="hover:text-gray-400">Apply</a>
+      <a href="#join" class="hover:text-gray-400">Join</a>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section id="home" class="text-center py-28 bg-gradient-to-b from-black to-gray-900 fade-up">
+    <h2 class="text-5xl font-bold mb-6">Welcome to PARA Z RP</h2>
+    <p class="text-lg mb-8">A Serious DayZ Roleplay Experience</p>
+    <a href="#apply" class="bg-red-600 px-8 py-3 rounded-2xl hover:bg-red-700">Apply Now</a>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="py-20 px-8 max-w-5xl mx-auto text-center fade-up">
+    <h2 class="text-3xl font-bold mb-6">About the Server</h2>
+    <p class="text-gray-300">
+      PARA Z RP is a story-driven DayZ roleplay server focused on immersive gameplay, realistic interactions,
+      and community storytelling. Build your character, form alliances, and survive in a dynamic world.
+    </p>
+  </section>
+
+  <!-- Features -->
+  <section class="py-16 px-8 grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+    <div class="bg-gray-900 p-6 rounded-2xl shadow-lg fade-up">
+      <h3 class="text-xl font-semibold mb-3">Serious RP</h3>
+      <p>Stay in character and create meaningful stories.</p>
+    </div>
+    <div class="bg-gray-900 p-6 rounded-2xl shadow-lg fade-up">
+      <h3 class="text-xl font-semibold mb-3">Custom Mods</h3>
+      <p>Unique features and balanced gameplay.</p>
+    </div>
+    <div class="bg-gray-900 p-6 rounded-2xl shadow-lg fade-up">
+      <h3 class="text-xl font-semibold mb-3">Active Community</h3>
+      <p>Events, factions, and evolving world.</p>
+    </div>
+  </section>
+
+  <!-- Rules -->
+  <section id="rules" class="py-20 px-8 bg-gray-900 fade-up">
+    <div class="max-w-4xl mx-auto">
+      <h2 class="text-3xl font-bold mb-6 text-center">Server Rules</h2>
+      <ul class="space-y-4 text-gray-300">
+        <li>• No random killing (KOS must have valid RP reason)</li>
+        <li>• Stay in character at all times</li>
+        <li>• Respect all players and staff</li>
+        <li>• No exploiting or cheating</li>
+        <li>• Value your life (no unrealistic actions)</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Application -->
+  <section id="apply" class="py-20 px-8 text-center fade-up">
+    <h2 class="text-3xl font-bold mb-6">Whitelist Application</h2>
+    <p class="mb-8 text-gray-300">Fill out our application to join the server.</p>
+    <form class="max-w-xl mx-auto space-y-4 text-left">
+      <input type="text" placeholder="Character Name" class="w-full p-3 rounded bg-gray-800">
+      <textarea placeholder="Character Backstory" class="w-full p-3 rounded bg-gray-800"></textarea>
+      <textarea placeholder="Why do you want to join?" class="w-full p-3 rounded bg-gray-800"></textarea>
+      <button class="w-full bg-red-600 py-3 rounded-xl hover:bg-red-700">Submit Application</button>
+    </form>
+  </section>
+
+  <!-- Join -->
+  <section id="join" class="py-20 bg-black text-center fade-up">
+    <h2 class="text-3xl font-bold mb-6">Join the Community</h2>
+    <p class="mb-8 text-gray-300">Connect with us on Discord and start your journey.</p>
+    <a href="#" class="bg-indigo-600 px-8 py-3 rounded-2xl hover:bg-indigo-700">https://discord.gg/vtPEpKah</a>
+  </section>
+
+  <!-- Footer -->
+  <footer class="text-center p-6 bg-black text-gray-500 fade-up">
+    © 2026 PARA Z RP. All rights reserved.
+  </footer>
+
+  <script>
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('show');
+        }
+      });
+    }, { threshold: 0.1 });
+
+    document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+  </script>
+
+</body>
+</html>
